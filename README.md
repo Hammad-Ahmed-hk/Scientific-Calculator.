@@ -16,8 +16,8 @@ A dark-themed scientific calculator with a desktop GUI, built with Python's stan
 Requires Python 3.8+ (tkinter ships with the standard Python installers).
 
 ```bash
-git clone https://github.com/Hammad-Ahmed-hk/Scientific-Calculator..git
-cd Scientific-Calculator.
+git clone https://github.com/Hammad-Ahmed-hk/Scientific-Calculator.git
+cd Scientific-Calculator
 python scientific_calculator.py
 ```
 

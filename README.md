@@ -29,7 +29,7 @@ python scientific_calculator.py
 ## Project structure
 
 ```
-Scientific-Calculator./
+Scientific-Calculator/
 ├── scientific_calculator.py   # GUI and calculation logic
 ├── README.md
 └── .gitignore
